@@ -1,7 +1,7 @@
 - css/
-	- animate.min.css - For all shared*
-	- shared.css - For all shared*
-	- style.css - For local CSS*
+	- animate.min.css - For all shared
+	- shared.css - For all shared
+	- style.css - For local CSS
 - img/
 	- cardBG.jpg
 	- cards.png
