@@ -1,0 +1,14 @@
+- css/
+	- animate.min.css - For all shared*
+	- shared.css - For all shared*
+	- style.css - For local CSS*
+- img/
+	- cardBG.jpg
+	- cards.png
+- js/
+	- cards.js - For all applications which needs cards within application network
+	- footer.js - For all applications within application network
+	- functionality.js - Specific functionality for “black-jack” application
+	- sounds.js - For all applications within application network
+
+- Index.html
