@@ -16,4 +16,9 @@ This function concludes all games variations. 3 arguments are passed into this f
 ```javascript
 return false;
 ```
-concludes the current game and "showAlert()" function telling javascript to stop everything until the next user event/bet.
+This "return" concludes the current game and "showAlert()" function telling javascript to stop everything until the next user event/bet.
+
+```javascript
+function checkAces(cardObj) 
+```
+"checkAces() is called 10 times throughout the app. The "playerCards" object is passed to verify if the player has aces and when to apply them as a value of one or eleven. Upon this evaluation, the function return the sum of the players cards.
