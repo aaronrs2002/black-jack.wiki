@@ -16,4 +16,4 @@ This function concludes all games variations. 3 arguments are passed into this f
 ```javascript
 return false;
 ```
-concludes the current game telling javascript to stop everything until the next user event/bet.
+concludes the current game and "showAlert()" function telling javascript to stop everything until the next user event/bet.
