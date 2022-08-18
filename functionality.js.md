@@ -28,3 +28,8 @@ function removeCards(dealerCards, playerCards)
 ```
 
 Every time a card leaves the deck the "removeCards()" function runs a "for loop" through the current cards against the original set of cards. If any of these are represented within the array of cards the dealer and player currently have they are removed from the deck.
+
+```javascript
+function ckInsurance(card1, card2) 
+```
+"ckInsurance()" is an optional event click the user may select. This link is generated once a "for loop", within the "deal()" function determines if the dealer has a value of 10 showing once the game starts.
