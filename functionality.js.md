@@ -12,3 +12,8 @@ In order to guide the user, many of the "action" buttons are disable once the us
 function showAlert(status, message, type) 
 ```
 This function concludes all games variations. 3 arguments are passed into this function in order to determine the game outcome. "status" is an argument which explains wether the user won, lost or pushed. "message" is the data being passed to the alert box with detailed information regarding the game outcome. The "type" argument determines what Bootstrap color code the alert message will be. 
+
+```javascript
+return false;
+```
+concludes the current game telling javascript to stop everything until the next user event/bet.
