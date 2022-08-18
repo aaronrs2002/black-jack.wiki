@@ -22,3 +22,9 @@ This "return" concludes the current game and "showAlert()" function telling java
 function checkAces(cardObj) 
 ```
 "checkAces() is called 10 times throughout the app. The "playerCards" object is passed to verify if the player has aces and when to apply them as a value of one or eleven. Upon this evaluation, the function return the sum of the players cards.
+
+```javascript
+function removeCards(dealerCards, playerCards)
+```
+
+Every time a card leaves the deck the "removeCards()" function runs a "for loop" through the current cards against the original set of cards. If any of these are represented within the array of cards the dealer and player currently have they are removed from the deck.
