@@ -33,3 +33,9 @@ Every time a card leaves the deck the "removeCards()" function runs a "for loop"
 function ckInsurance(card1, card2) 
 ```
 "ckInsurance()" is an optional event click the user may select. This link is generated once a "for loop", within the "deal()" function determines if the dealer has a value of 10 showing once the game starts.
+
+```javascript
+function deal(playerBet)
+```
+
+Currently, this function is around 80 lines which a major portion of this application. When "deal()" is fired this initial steps it takes include reseting all necessary variables and html elements. Some elements need to be hidden for this new round, some elements need to update their display to the current new game. Next, a "for loop" is run through a new deck of 52, which was stored in local storage on page load. This "for loop" picks five random numbers between 1 and 52. These 5 random numbers correlate with the specific cards being deal. 2 to the dealer, two to the player and one "burn card", which is saved through the game and refreshed every deal here. The html is wrapped around the card value using a "for loop", which appends to a string. and is applied to its HTML target element for display. The "playerTotal" is evaluated. If the player get 22 or 21 the game will take different steps. Otherwise, the new details are displayed while specific button are disabled.
