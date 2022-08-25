@@ -54,3 +54,5 @@ The function hits a cross road here. If this game has been "split" a close copy 
 
 
 For both "split" and a "standard game" the results are passed through "showAlert()" and "setPlayerMoney(playerMoney)" fires off as well. 
+
+"addCard()" will be called based on multiple conditions later in the "stay()" function. These conditions will constantly be updating "document.getElementById("dealerTotal").innerHTML = dealerTotal;"
