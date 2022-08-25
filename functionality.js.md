@@ -42,4 +42,15 @@ Currently, this function is around 80 lines which a major portion of this applic
 ```javascript 
 function stay(whichHand)
 ```
-First order of business is to determine if this a "split" game, meaning 2 games are currently running. "confirmations" will have length of 2 if both games are ready for the dealer.
+First order of business is to determine if this a "split" game, meaning 2 games are currently running. "confirmations" will have length of 2 if both games are ready for the dealer. If the user is splitting their hand, there is an extra "disabling" of buttons. However, once the "confirmation length " is 2 or it is confirmed that this is a standard game, the dealers cards are displayed. Their current total is presented and the user's "#playBts" are hidden.
+
+```javascript
+function addcard() 
+```
+
+This is a nested function. The scope resides within the "stay()" function. This means it only is called when the dealer is playing. First it needs to select a random number within the current "cards" index and add it to the "dealerCards." Next, the chose card is removed from the current deck and the "checkAces(dealerCards)" is fired to see if the current total can be "optimized" by any aces the dealer may be holding.
+
+The function hits a cross road here. If this game has been "split" a close copy of what occurs if this was a standard game. However, it is put through a "for loop" to determine the comparisons between the hands of the dealer and the player. 
+
+
+For both "split" and a "standard game" the results are passed through "showAlert()" and "setPlayerMoney(playerMoney)" fires off as well. 
